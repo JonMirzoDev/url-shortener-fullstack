@@ -1,0 +1,69 @@
+# === Dependencies ===
+
+node_modules/
+.pnpm-store/
+
+.yarn/
+.pnp.*
+
+
+# === Build outputs ===
+dist/
+
+build/
+out/
+.next/
+
+.turbo/
+*.tsbuildinfo
+
+
+# === Environment / secrets ===
+.env
+.env.local
+.env.*.local
+
+*.pem
+*.key
+
+# === Logs ===
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+pnpm-debug.log*
+
+
+# === Test coverage ===
+coverage/
+.nyc_output/
+
+# === Caches ===
+.cache/
+.parcel-cache/
+
+.vite/
+.eslintcache
+
+# === Editor / IDE ===
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+*.swp
+*.swo
+
+# === OS junk ===
+.DS_Store
+Thumbs.db
+
+# === AI tooling state ===
+.claude/
+
+.aider*
+.cursor*
+
+# === Personal notes ====
+notes/
